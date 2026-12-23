@@ -2,8 +2,6 @@
 
 ## Overview
 
-This repository is created as part of **Practical 1 of the Machine Learning Operations (MLOps) course** at Nirma University.
-
 The practical demonstrates the fundamentals of version control using Git and GitHub, including repository creation, tracking changes, managing branches, and collaborating with another developer through pull requests and merging.
 
 A Bengaluru House Prices dataset is included along with a Python script to establish a basic dataset-processing project structure.
